@@ -3,7 +3,9 @@ The Team is Comprised of:
 Milly + Megan
 ### The Idea/Motivation/Proposed Outcome
 **Idea:** An AR app which displays data sets from the current coronavirus pandemic (deaths, infected, recovered, etc.) with the option to compare/contrast these data sets between each other, between different areas and other projections. This AR app can be used on the users phone to display the data visualizations in their space of choice. 
+
 **Motivation:** To make an educational tool that informs users about pandemics, both past, future and present. Data visualization at its core allows people to easily digest information that is sometimes abstract and might otherwise take up valuable time to understand. Furthermore, 3D representations of data often give users the chance to comprehend the data in ways that 2D can’t manage. The motivation is to improve comprehension of data sets by creating such a visualization. 
+
 **Proposed Outcome:** An AR simulation that displays relevant pandemic statistics in 3D (using one’s phone as the viewpoint) wherein the user can select multiple data sets to compare and contrast in order to get a better comprehension of these data sets. 
 
 
@@ -27,7 +29,7 @@ Milly + Megan
 * Where are we targeting (which states, which cities, etc.)
 * What pandemic data sets from this and other pandemics (deaths, positive tests, recovery, etc.)
 
-**Visual Design **
+**Visual Design**
 * Designing how these statistics are going to look like
 * What is the best way to represent them (what color, are they transparent, etc.)
 * How “3D” do we make the representation?
