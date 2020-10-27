@@ -38,6 +38,7 @@ Does it work as expected?
 What can we improve/take out to make it easier to understand?
 Implementation in Unity
 Taking lessons learned from user testing and implementing those changes
-Final delivery
-Documentation
-Presentation
+
+**Final delivery**
+* Documentation
+1. Presentation
