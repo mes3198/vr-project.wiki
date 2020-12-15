@@ -30,7 +30,9 @@ In general, the feedback from the user group was positive
 ## Changes Implemented
 
 After careful examination of the feedback, we concluded that were several updates that could be made in the time left:
-1. **Improve readability of Augmented Reality Models** This could be done by making the models smaller
+1. **Improve readability of Augmented Reality Models** 
+
+This could be done by making the models smaller so that the entire display on the tablet. In many instances, the user would be zoomed in on one page to focus on the details of a smaller model. Then they would turn the page, the next model would appear, and the user would immediately jump background a few feet so that the entire model would come into view. This was confirmed by the fact that separate users said "wow, that's a big one" when referring to the models. This feedback indicated that the sizes of the models should be consistent across the entire book in order to give the user the more enjoyable experience of flipping through the pages while sitting in place.
 2. **Improve readability of 2D print-outs when viewed with AR models**
 3. **Change tracking markers so Vuforia recognizes them more easily**
 4. **Add more**
