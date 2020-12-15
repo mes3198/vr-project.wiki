@@ -1,5 +1,8 @@
 ### Usability Report and Applied Changes
-## Guideline 
+## Summation of User Feedback
+In general, the feedback from the user group was positive
+
+## Questionnaire 
 How would you describe your overall experience with the AR/VR application? 
 What did you like the most about using this product? 
 What did you like the least? 
