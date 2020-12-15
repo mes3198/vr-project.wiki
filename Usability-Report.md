@@ -3,9 +3,11 @@
 In general, the feedback from the user group was positive
 
 ## Questionnaire 
-> How would you describe your overall experience with the AR/VR application? 
-> What did you like the most about using this product? 
-> What did you like the least? 
+How would you describe your overall experience with the AR/VR application? 
+
+***
+What did you like the most about using this product? 
+What did you like the least? 
 What, if anything, surprised you about the experience? 
 What, if anything, caused you frustration? 
 On a scale from 1 to 5 (1=not at all likely, 5=very likely), how likely are you to recommend this product to a friend? 
