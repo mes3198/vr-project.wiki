@@ -4,6 +4,10 @@
 
 ### C#
 
+### Augmented Reality
+
+Before becoming a student at THI, Augmented and Virtual Reality seemed like such a futuristic, abstract technology. I never thought I would come into contact with it. Perhaps for this lack of exposure, when I first began this class creating an AR/VR Unity project seemed like an insurmountable task.
+
 ### Project Management 
 
 # Future Scope
