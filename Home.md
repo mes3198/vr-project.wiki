@@ -1,7 +1,7 @@
 ### Augmented Reality Coronavirus App
 The Team is Comprised of:
 Milly + Megan
-### The Idea/Motivation/Proposed Outcome
+### Ideation Report
 **Idea:** An Augmented Reality app which displays data sets from the current coronavirus pandemic (deaths, infections, recoveries, etc.) in addition to other forms of data visualization, such as models and infographics. This AR app is designed to be used on a tablet, pointed at a arranged set of printed out, 2D images (the tracking markers) and the display an augmented realization of the print out which provides informational enrichment for the user.
 
 **Motivation:** To make an educational tool that informs users about the coronavirus. Data visualization at its core allows people to easily digest information that is sometimes abstract and might otherwise take up valuable time to understand. Furthermore, 3D representations of data often give users the chance to comprehend the data in ways that 2D doesn't allow. The motivation is to improve comprehension of data sets by creating such a visualization. In addition, creating a tool that is interactive can making the process of learning more memorable and enjoyable. 
@@ -52,6 +52,10 @@ Milly + Megan
 * Documentation
 * Presentation
 
-![Example1](https://www.meetingsnet.com/sites/meetingsnet.com/files/styles/article_featured_retina/public/augmentedreality.jpeg?itok=b5my43ZQ)
+### Technical Documentation
 
-![Example 2](http://jolamux.com/master/img/ar/dataViz/img-AR-data-final-11.jpg)
+### Usability Report and Applied Changes
+
+### Lessons Learned
+
+### Future Scope
