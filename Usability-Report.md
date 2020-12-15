@@ -29,7 +29,7 @@ In general, the feedback from the user group was positive
 
 ## Changes Implemented
 
-After careful examination of the feedback, we concluded that were several updates that could be made in the remaining time. **However, it should be pointed out that due to the coronavirus, the team lost access to an important component of this project (printers) and therefore could not implement some of the changes.**
+After careful examination of the feedback, we concluded that were several updates that could be made in the remaining time. _**However, it should be pointed out that due to the coronavirus, the team lost access to an important component of this project (printers) and therefore could not implement some of the changes.**_
 
 1. **Improve readability of Augmented Reality Models** 
 
